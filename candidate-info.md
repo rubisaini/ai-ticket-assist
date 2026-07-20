@@ -1,10 +1,10 @@
 # Candidate Information
 
-Name: [Your Name] / Role: [Your Role] / Primary Technology Stack: React, Node.js, TypeScript
+Name: Rubi / Role: Technical Lead / Primary Technology Stack: React, Node.js, TypeScript
 
 Primary AI Tool Used: Cursor / Project Option Selected: Support Ticket Management System (Core)
 
-Assessment Start Date: 2026-07-20 / Submission Date: [TBD]
+Assessment Start Date: 2026-07-20 / Submission Date: 2026-07-20
 
 ## Project Summary
 
