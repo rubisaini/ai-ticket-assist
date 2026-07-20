@@ -1,0 +1,16 @@
+---
+description: Support Ticket Management System — AI assessment project conventions
+globs: **/*
+alwaysApply: true
+---
+
+# Project Rules
+
+- Stack: Node.js Express API + React Vite frontend + SQLite
+- Status changes ONLY via PATCH /api/tickets/:id/status using stateMachine.ts
+- Field updates via PUT /api/tickets/:id (never include status)
+- Core scope: no authentication, no user CRUD UI
+- API errors: { error: string } with 400/404/422
+- Use parameterized SQL queries only
+- Do not commit secrets or .db files
+- Update ai-prompts/ when completing lifecycle phases
